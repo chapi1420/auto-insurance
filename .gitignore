@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+/modeling/catboost_info
+/modeling/mlruns
+/modeling/model.pkl
